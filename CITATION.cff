@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this methodology, please cite it as below."
+title: "FlyHint methodology"
+type: dataset
+authors:
+  - name: "FlyHint"
+    website: "https://flyhint.app"
+version: "fare-cohort-v1"
+date-released: "2026-12-18"
+url: "https://flyhint.app/en/methodology/"
+repository-code: "https://github.com/FlyHint/open-data"
+license: CC-BY-4.0
+keywords:
+  - airfare
+  - flight prices
+  - price history
+  - methodology

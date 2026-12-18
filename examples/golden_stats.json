@@ -1,0 +1,150 @@
+{
+ "_comment": "V3 P0-04: shared golden vectors \u2014 tests/test_analytics.py (Python) and apps/web/lib/stats.test.ts (TS) must both pass. Thresholds: config/analytics_policy.json (10% / \u20ac15).",
+ "quantiles": [
+  {
+   "dist": [
+    [
+     5,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "q": 0.25,
+   "expect": 5
+  },
+  {
+   "dist": [
+    [
+     5,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "q": 0.5,
+   "expect": 10
+  },
+  {
+   "dist": [
+    [
+     5,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "q": 0.75,
+   "expect": 10
+  },
+  {
+   "dist": [
+    [
+     5,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "q": 0.9,
+   "expect": 20
+  },
+  {
+   "dist": [
+    [
+     100,
+     0.5
+    ],
+    [
+     80,
+     0.25
+    ],
+    [
+     120,
+     0.25
+    ]
+   ],
+   "q": 0.25,
+   "expect": 80
+  },
+  {
+   "dist": [
+    [
+     100,
+     0.5
+    ],
+    [
+     80,
+     0.25
+    ],
+    [
+     120,
+     0.25
+    ]
+   ],
+   "q": 0.5,
+   "expect": 100
+  }
+ ],
+ "below": [
+  {
+   "price": 70,
+   "q25": 80,
+   "median": 100,
+   "expect": true,
+   "why": "under Q25, 30% and \u20ac30 under the median"
+  },
+  {
+   "price": 80,
+   "q25": 80,
+   "median": 100,
+   "expect": false,
+   "why": "equal to Q25 is not under it"
+  },
+  {
+   "price": 88,
+   "q25": 90,
+   "median": 100,
+   "expect": false,
+   "why": "12% but only \u20ac12 under the median (<\u20ac15)"
+  },
+  {
+   "price": 180,
+   "q25": 190,
+   "median": 198,
+   "expect": false,
+   "why": "\u20ac18 but only 9.1% under the median (<10%)"
+  },
+  {
+   "price": 120,
+   "q25": 150,
+   "median": 200,
+   "expect": true,
+   "why": "40% and \u20ac80 under"
+  }
+ ]
+}
