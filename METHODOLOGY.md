@@ -75,9 +75,11 @@ How every number on [flyhint.app](https://flyhint.app) is produced. Method versi
 
 ## 6. Forecasts
 
-No forecast is published. Two questions are tested privately on flights that later departed (fixed panel of direct flights,
-hourly checks): a drop of ≥ €10 within 7 days, and a drop to ≤ p0 − max(€5, 10% p0) within 7 days (14 half-day slots; a slot
-without observation makes the outcome "unknown", never "no drop"). A probability appears only after ≥ 500 finished
+No forecast is published. Questions are tested privately on flights that later departed (fixed panel of direct flights,
+hourly checks; only departures returned in ≥ 23 of the last 24 checks): a drop of ≥ €10 within 7 days; a drop to
+≤ p0 − max(€5, 10% p0) within 7 days (14 half-day slots; a slot without observation makes the outcome "unknown", never
+"no drop"); and — the first one planned for the site — **the last week before departure**: for a departure 1–7 days ahead,
+will a fare ≤ p0 − max(€5, 10% p0) be seen before it leaves. Longer windows (21, 60 days) follow as data accumulates. A probability appears only after ≥ 500 finished
 departures with known outcome, ≥ 100 of each outcome, two later hold-out periods and a better Brier score than a simple
 baseline — and it will be labelled as an estimate.
 

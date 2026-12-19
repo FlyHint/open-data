@@ -2,6 +2,12 @@
 
 Every change of a formula, threshold, rule or data source used on https://flyhint.app. Dates in UTC.
 
+## 2026-12-19
+- Forecasts (private test, nothing published): a last-week question added — departures 1–7 days ahead, a drop to
+  ≤ p0 − max(€5, 10% p0) before departure; baseline = past share by days left. It is the first candidate for the site;
+  the same admission rules apply (≥ 500 finished departures with known outcome, ≥ 100 of each outcome, two later hold-out
+  periods, better Brier score than the baseline).
+
 ## 2026-12-18 — first public version
 - Methodology `fare-cohort-v1`, policy `policy-2026-12-09` (verdict gates, Q25/Q75 rule with ≥ 10% and ≥ €15, outlier
   floor 30% of the route median, recency half-life 90 days, no self-comparison).
