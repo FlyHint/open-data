@@ -75,13 +75,22 @@ How every number on [flyhint.app](https://flyhint.app) is produced. Method versi
 
 ## 6. Forecasts
 
-No forecast is published. Questions are tested privately on flights that later departed (fixed panel of direct flights,
-hourly checks; only departures returned in ≥ 23 of the last 24 checks): a drop of ≥ €10 within 7 days; a drop to
-≤ p0 − max(€5, 10% p0) within 7 days (14 half-day slots; a slot without observation makes the outcome "unknown", never
-"no drop"); and — the first one planned for the site — **the last week before departure**: for a departure 1–7 days ahead,
-will a fare ≤ p0 − max(€5, 10% p0) be seen before it leaves. Longer windows (21, 60 days) follow as data accumulates. A probability appears only after ≥ 500 finished
-departures with known outcome, ≥ 100 of each outcome, two later hold-out periods and a better Brier score than a simple
-baseline — and it will be labelled as an estimate.
+Since 2026-12-20 the **last-week forecast is published as an experimental estimate** — on route pages (section
+"Will prices drop before departure?") and on the page of each covered departure. Scope: the fixed panel of direct flights
+with hourly checks; only departures returned in ≥ 23 of the last 24 checks, leaving 1–7 days later. Question: will a fare
+≤ p0 − max(€5, 10% p0) be seen in the Aviasales cache before departure (p0 = last panel price at forecast time). The
+probability comes from the fixed candidate rule `L7M2` (version `l7m2-2026-12-19`, fixed before any outcome): base = share
+of drops among checked panel departures with the same days left, smoothed towards a prior of 0.2; × 1.6 when the price
+now is at least the drop margin above its own 72-hour low, × 0.4 when it is at its 72-hour low; kept within 2–95%. It is
+shown as a word plus an approximate percentage: *likely* (≥ 50%),
+*possible* (25–49%), *unlikely* (< 25%). The label reads "Experimental estimate — accuracy is being checked"; it is a hint,
+not advice to wait or to buy.
+
+Every forecast is written down before its outcome is known and checked when the flight departs (half-day slots; a slot
+without observation makes the outcome "unknown", never "no drop"). The label changes from "experimental" to "tested" only
+after ≥ 500 finished departures with known outcome, ≥ 100 of each outcome, two later hold-out periods and a better Brier
+score than a simple baseline (past share by days left). Other questions — a drop of ≥ €10 within 7 days; a drop to
+≤ p0 − max(€5, 10% p0) within 7 days — are still tested privately; longer windows (21, 60 days) follow as data accumulates.
 
 ## 7. Not done on purpose
 

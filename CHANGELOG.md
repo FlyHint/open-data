@@ -2,6 +2,12 @@
 
 Every change of a formula, threshold, rule or data source used on https://flyhint.app. Dates in UTC.
 
+## 2026-12-20
+- Last-week forecast (candidate `L7M2`) published as an **experimental estimate** before admission: route pages
+  (https://flyhint.app/en/routes/) and departure pages; words *likely* / *possible* / *unlikely* (≥ 50% / 25–49% / < 25%)
+  plus an approximate percentage; labelled "accuracy is being checked". Admission rules unchanged — after passing them the
+  label becomes "tested".
+
 ## 2026-12-19
 - Forecasts (private test, nothing published): a last-week question added — departures 1–7 days ahead, a drop to
   ≤ p0 − max(€5, 10% p0) before departure; baseline = past share by days left. It is the first candidate for the site;
