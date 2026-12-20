@@ -3,6 +3,8 @@
 Every change of a formula, threshold, rule or data source used on https://flyhint.app. Dates in UTC.
 
 ## 2026-12-20
+- Route pages answer common questions (typical price, cheapest month and weekday to fly, nonstop flight time) and
+  https://flyhint.app/en/deals/ lists Easter 2027 and February 2027 fares; rules and minimum data in METHODOLOGY §2.
 - Last-week forecast (candidate `L7M2`) published as an **experimental estimate** before admission: route pages
   (https://flyhint.app/en/routes/) and departure pages; words *likely* / *possible* / *unlikely* (≥ 50% / 25–49% / < 25%)
   plus an approximate percentage; labelled "accuracy is being checked". Admission rules unchanged — after passing them the
