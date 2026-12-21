@@ -2,6 +2,11 @@
 
 Every change of a formula, threshold, rule or data source used on https://flyhint.app. Dates in UTC.
 
+## 2026-12-21
+- First open tables: [data/](data/) — typical one-way economy fares on 131 routes, by route and by month of departure
+  (median, 25th–75th percentile, number of observations). Same rules as on the site; live numbers: https://flyhint.app/en/routes/ber-sto/
+  and other route pages.
+
 ## 2026-12-20
 - Route pages answer common questions (typical price, cheapest month and weekday to fly, nonstop flight time) and
   https://flyhint.app/en/deals/ lists Easter 2027 and February 2027 fares; rules and minimum data in METHODOLOGY §2.

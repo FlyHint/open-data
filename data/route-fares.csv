@@ -1,0 +1,132 @@
+route,origin,destination,p25_eur,median_eur,p75_eur,fares,departure_days,snapshot_date,page
+ALA-DPS,Almaty,Denpasar (Bali),321,374,411,929,267,2026-12-21,https://flyhint.app/en/routes/ala-dps/
+ALA-HKT,Almaty,Phuket,247,287,312,1040,249,2026-12-21,https://flyhint.app/en/routes/ala-hkt/
+ALA-NQZ,Almaty,Astana,50,54,69,880,252,2026-12-21,https://flyhint.app/en/routes/ala-nqz/
+ALA-PQC,Almaty,Phu Quoc,287,318,363,901,213,2026-12-21,https://flyhint.app/en/routes/ala-pqc/
+AMS-IST,Amsterdam,Istanbul,105,122,158,699,205,2026-12-21,https://flyhint.app/en/routes/ams-ist/
+ANK-TAS,Ankara,Tashkent,136,154,172,2557,237,2026-12-21,https://flyhint.app/en/routes/ank-tas/
+AYT-ALA,Antalya,Almaty,132,145,174,960,258,2026-12-21,https://flyhint.app/en/routes/ayt-ala/
+AYT-IST,Antalya,Istanbul,26,28,33,1680,333,2026-12-21,https://flyhint.app/en/routes/ayt-ist/
+AYT-TBS,Antalya,Tbilisi,96,113,136,831,208,2026-12-21,https://flyhint.app/en/routes/ayt-tbs/
+BAK-BEG,Baku,Belgrade,121,149,178,967,262,2026-12-21,https://flyhint.app/en/routes/bak-beg/
+BAK-MIL,Baku,Milan,86,126,152,1043,230,2026-12-21,https://flyhint.app/en/routes/bak-mil/
+BAK-TAS,Baku,Tashkent,138,149,167,2715,278,2026-12-21,https://flyhint.app/en/routes/bak-tas/
+BAK-TBS,Baku,Tbilisi,82,85,95,1053,288,2026-12-21,https://flyhint.app/en/routes/bak-tbs/
+BCN-IST,Barcelona,Istanbul,78,92,111,1178,256,2026-12-21,https://flyhint.app/en/routes/bcn-ist/
+BEG-IST,Belgrade,Istanbul,90,106,124,1343,280,2026-12-21,https://flyhint.app/en/routes/beg-ist/
+BER-STO,Berlin,Stockholm,55,67,90,738,183,2026-12-21,https://flyhint.app/en/routes/ber-sto/
+BJS-BKK,Beijing,Bangkok,109,116,137,1135,242,2026-12-21,https://flyhint.app/en/routes/bjs-bkk/
+BJS-NHA,Beijing,Nha Trang,129,144,160,1128,237,2026-12-21,https://flyhint.app/en/routes/bjs-nha/
+BJS-SEL,Beijing,Seoul,104,115,117,1074,268,2026-12-21,https://flyhint.app/en/routes/bjs-sel/
+BJS-SHA,Beijing,Shanghai,93,108,217,1128,288,2026-12-21,https://flyhint.app/en/routes/bjs-sha/
+BJS-SYX,Beijing,Sanya,158,190,228,1002,242,2026-12-21,https://flyhint.app/en/routes/bjs-syx/
+BJS-TAS,Beijing,Tashkent,227,235,257,1795,222,2026-12-21,https://flyhint.app/en/routes/bjs-tas/
+BKK-DAD,Bangkok,Da Nang,72,75,79,991,210,2026-12-21,https://flyhint.app/en/routes/bkk-dad/
+BKK-DPS,Bangkok,Denpasar (Bali),129,137,146,1032,238,2026-12-21,https://flyhint.app/en/routes/bkk-dps/
+BKK-HKT,Bangkok,Phuket,35,38,44,1292,256,2026-12-21,https://flyhint.app/en/routes/bkk-hkt/
+BKK-PQC,Bangkok,Phu Quoc,58,67,72,922,166,2026-12-21,https://flyhint.app/en/routes/bkk-pqc/
+BKK-TAS,Bangkok,Tashkent,255,311,330,1848,239,2026-12-21,https://flyhint.app/en/routes/bkk-tas/
+BSZ-IST,Bishkek,Istanbul,113,127,153,1797,245,2026-12-21,https://flyhint.app/en/routes/bsz-ist/
+BSZ-OSS,Bishkek,Osh,52,54,153,1710,237,2026-12-21,https://flyhint.app/en/routes/bsz-oss/
+BSZ-TAS,Bishkek,Tashkent,67,74,82,1869,239,2026-12-21,https://flyhint.app/en/routes/bsz-tas/
+BUD-EVN,Budapest,Yerevan,51,66,97,925,223,2026-12-21,https://flyhint.app/en/routes/bud-evn/
+BUS-IST,Batumi,Istanbul,79,102,144,837,217,2026-12-21,https://flyhint.app/en/routes/bus-ist/
+BUS-TAS,Batumi,Tashkent,212,234,264,1909,209,2026-12-21,https://flyhint.app/en/routes/bus-tas/
+CAN-HKT,Guangzhou,Phuket,119,132,147,802,167,2026-12-21,https://flyhint.app/en/routes/can-hkt/
+CAN-NHA,Guangzhou,Nha Trang,118,126,141,952,218,2026-12-21,https://flyhint.app/en/routes/can-nha/
+CAN-TAS,Guangzhou,Tashkent,202,235,252,1879,237,2026-12-21,https://flyhint.app/en/routes/can-tas/
+COV-IST,Mersin,Istanbul,26,32,47,735,156,2026-12-21,https://flyhint.app/en/routes/cov-ist/
+DPS-HKT,Denpasar (Bali),Phuket,91,103,117,1016,197,2026-12-21,https://flyhint.app/en/routes/dps-hkt/
+DPS-SHA,Denpasar (Bali),Shanghai,159,180,204,907,214,2026-12-21,https://flyhint.app/en/routes/dps-sha/
+DPS-SIN,Denpasar (Bali),Singapore,52,60,76,923,220,2026-12-21,https://flyhint.app/en/routes/dps-sin/
+DXB-CMB,Dubai,Colombo,178,204,239,702,147,2026-12-21,https://flyhint.app/en/routes/dxb-cmb/
+DXB-DPS,Dubai,Denpasar (Bali),290,323,357,787,181,2026-12-21,https://flyhint.app/en/routes/dxb-dps/
+DXB-IST,Dubai,Istanbul,129,146,177,753,189,2026-12-21,https://flyhint.app/en/routes/dxb-ist/
+DXB-MLE,Dubai,Male,213,245,267,846,208,2026-12-21,https://flyhint.app/en/routes/dxb-mle/
+DXB-TAS,Dubai,Tashkent,163,180,204,1867,241,2026-12-21,https://flyhint.app/en/routes/dxb-tas/
+EVN-BEG,Yerevan,Belgrade,74,95,131,1649,271,2026-12-21,https://flyhint.app/en/routes/evn-beg/
+EVN-DXB,Yerevan,Dubai,201,211,238,931,195,2026-12-21,https://flyhint.app/en/routes/evn-dxb/
+EVN-MIL,Yerevan,Milan,56,75,106,1996,304,2026-12-21,https://flyhint.app/en/routes/evn-mil/
+EVN-PAR,Yerevan,Paris,63,94,117,2269,308,2026-12-21,https://flyhint.app/en/routes/evn-par/
+EVN-ROM,Yerevan,Rome,48,74,95,2288,322,2026-12-21,https://flyhint.app/en/routes/evn-rom/
+EVN-TBS,Yerevan,Tbilisi,76,99,136,1154,256,2026-12-21,https://flyhint.app/en/routes/evn-tbs/
+FRA-TAS,Frankfurt,Tashkent,230,252,283,1992,264,2026-12-21,https://flyhint.app/en/routes/fra-tas/
+HKT-ALA,Phuket,Almaty,251,279,314,917,187,2026-12-21,https://flyhint.app/en/routes/hkt-ala/
+HKT-DPS,Phuket,Denpasar (Bali),96,112,140,1085,203,2026-12-21,https://flyhint.app/en/routes/hkt-dps/
+HKT-NQZ,Phuket,Astana,232,285,355,881,168,2026-12-21,https://flyhint.app/en/routes/hkt-nqz/
+HKT-SHA,Phuket,Shanghai,141,147,164,994,190,2026-12-21,https://flyhint.app/en/routes/hkt-sha/
+HKT-SIN,Phuket,Singapore,64,76,109,820,162,2026-12-21,https://flyhint.app/en/routes/hkt-sin/
+HKT-TAS,Phuket,Tashkent,261,321,356,1849,240,2026-12-21,https://flyhint.app/en/routes/hkt-tas/
+IST-AYT,Istanbul,Antalya,26,27,31,1907,324,2026-12-21,https://flyhint.app/en/routes/ist-ayt/
+IST-BAK,Istanbul,Baku,85,109,130,1763,322,2026-12-21,https://flyhint.app/en/routes/ist-bak/
+IST-BSZ,Istanbul,Bishkek,120,124,141,2631,246,2026-12-21,https://flyhint.app/en/routes/ist-bsz/
+IST-CPT,Istanbul,Cape Town,444,463,598,938,203,2026-12-21,https://flyhint.app/en/routes/ist-cpt/
+IST-JED,Istanbul,Jeddah,132,150,170,1169,182,2026-12-21,https://flyhint.app/en/routes/ist-jed/
+IST-KUL,Istanbul,Kuala Lumpur,269,312,354,1056,193,2026-12-21,https://flyhint.app/en/routes/ist-kul/
+IST-LON,Istanbul,London,67,75,91,1295,270,2026-12-21,https://flyhint.app/en/routes/ist-lon/
+IST-SAO,Istanbul,Sao Paulo,493,557,662,1438,277,2026-12-21,https://flyhint.app/en/routes/ist-sao/
+IST-SSH,Istanbul,Sharm el Sheikh,60,71,95,761,214,2026-12-21,https://flyhint.app/en/routes/ist-ssh/
+IST-TAS,Istanbul,Tashkent,163,165,167,2811,313,2026-12-21,https://flyhint.app/en/routes/ist-tas/
+IST-TBS,Istanbul,Tbilisi,80,86,126,1142,256,2026-12-21,https://flyhint.app/en/routes/ist-tbs/
+IST-UGC,Istanbul,Urgench,206,223,245,2708,331,2026-12-21,https://flyhint.app/en/routes/ist-ugc/
+KUL-TAS,Kuala Lumpur,Tashkent,285,305,337,1871,242,2026-12-21,https://flyhint.app/en/routes/kul-tas/
+LHE-TAS,Lahore,Tashkent,151,273,437,1802,195,2026-12-21,https://flyhint.app/en/routes/lhe-tas/
+MIL-TAS,Milan,Tashkent,232,255,276,2549,223,2026-12-21,https://flyhint.app/en/routes/mil-tas/
+MIL-UGC,Milan,Urgench,289,312,339,1832,197,2026-12-21,https://flyhint.app/en/routes/mil-ugc/
+MUC-IST,Munich,Istanbul,59,81,129,777,209,2026-12-21,https://flyhint.app/en/routes/muc-ist/
+NCU-ALA,Nukus,Almaty,111,124,139,1774,196,2026-12-21,https://flyhint.app/en/routes/ncu-ala/
+NCU-SCO,Nukus,Aktau,228,260,290,1630,189,2026-12-21,https://flyhint.app/en/routes/ncu-sco/
+NHA-ALA,Nha Trang,Almaty,276,320,352,735,186,2026-12-21,https://flyhint.app/en/routes/nha-ala/
+NHA-BKK,Nha Trang,Bangkok,64,69,73,1054,218,2026-12-21,https://flyhint.app/en/routes/nha-bkk/
+NHA-NQZ,Nha Trang,Astana,308,364,412,778,205,2026-12-21,https://flyhint.app/en/routes/nha-nqz/
+NQZ-ALA,Astana,Almaty,44,48,65,990,277,2026-12-21,https://flyhint.app/en/routes/nqz-ala/
+NQZ-HKT,Astana,Phuket,312,339,373,960,252,2026-12-21,https://flyhint.app/en/routes/nqz-hkt/
+NQZ-NHA,Astana,Nha Trang,376,407,437,941,244,2026-12-21,https://flyhint.app/en/routes/nqz-nha/
+OSS-BSZ,Osh,Bishkek,52,53,286,1699,216,2026-12-21,https://flyhint.app/en/routes/oss-bsz/
+PAR-BCN,Paris,Barcelona,38,45,66,1081,273,2026-12-21,https://flyhint.app/en/routes/par-bcn/
+PAR-IST,Paris,Istanbul,84,96,113,1146,281,2026-12-21,https://flyhint.app/en/routes/par-ist/
+PAR-MIL,Paris,Milan,30,38,55,966,237,2026-12-21,https://flyhint.app/en/routes/par-mil/
+PQC-NQZ,Phu Quoc,Astana,305,356,405,721,155,2026-12-21,https://flyhint.app/en/routes/pqc-nqz/
+RMO-BAK,Chisinau,Baku,97,121,171,789,183,2026-12-21,https://flyhint.app/en/routes/rmo-bak/
+ROM-PAR,Rome,Paris,37,44,60,1155,261,2026-12-21,https://flyhint.app/en/routes/rom-par/
+SCO-BAK,Aktau,Baku,44,52,77,815,221,2026-12-21,https://flyhint.app/en/routes/sco-bak/
+SCO-NCU,Aktau,Nukus,179,236,269,1765,187,2026-12-21,https://flyhint.app/en/routes/sco-ncu/
+SHA-SYX,Shanghai,Sanya,124,201,276,1169,276,2026-12-21,https://flyhint.app/en/routes/sha-syx/
+SHA-TAS,Shanghai,Tashkent,217,228,266,1840,241,2026-12-21,https://flyhint.app/en/routes/sha-tas/
+SIN-BKK,Singapore,Bangkok,86,97,130,772,173,2026-12-21,https://flyhint.app/en/routes/sin-bkk/
+SKD-IST,Samarkand,Istanbul,175,191,204,1878,234,2026-12-21,https://flyhint.app/en/routes/skd-ist/
+SKD-TAS,Samarkand,Tashkent,15,21,225,1888,250,2026-12-21,https://flyhint.app/en/routes/skd-tas/
+SSH-IST,Sharm el Sheikh,Istanbul,58,65,96,873,208,2026-12-21,https://flyhint.app/en/routes/ssh-ist/
+STO-CUN,Stockholm,Cancun,444,473,647,682,111,2026-12-21,https://flyhint.app/en/routes/sto-cun/
+TAS-ALA,Tashkent,Almaty,69,85,88,1954,272,2026-12-21,https://flyhint.app/en/routes/tas-ala/
+TAS-ANK,Tashkent,Ankara,134,164,178,1716,218,2026-12-21,https://flyhint.app/en/routes/tas-ank/
+TAS-BAK,Tashkent,Baku,145,154,159,1099,172,2026-12-21,https://flyhint.app/en/routes/tas-bak/
+TAS-BJS,Tashkent,Beijing,225,246,248,1902,257,2026-12-21,https://flyhint.app/en/routes/tas-bjs/
+TAS-BKK,Tashkent,Bangkok,232,284,313,1925,271,2026-12-21,https://flyhint.app/en/routes/tas-bkk/
+TAS-BSZ,Tashkent,Bishkek,59,67,79,1872,236,2026-12-21,https://flyhint.app/en/routes/tas-bsz/
+TAS-BUS,Tashkent,Batumi,220,240,273,1528,172,2026-12-21,https://flyhint.app/en/routes/tas-bus/
+TAS-CAN,Tashkent,Guangzhou,205,227,279,1510,172,2026-12-21,https://flyhint.app/en/routes/tas-can/
+TAS-DXB,Tashkent,Dubai,153,173,188,1933,270,2026-12-21,https://flyhint.app/en/routes/tas-dxb/
+TAS-HGH,Tashkent,Hangzhou,211,228,288,1740,204,2026-12-21,https://flyhint.app/en/routes/tas-hgh/
+TAS-IST,Tashkent,Istanbul,150,167,168,1506,172,2026-12-21,https://flyhint.app/en/routes/tas-ist/
+TAS-MIL,Tashkent,Milan,227,252,273,1759,219,2026-12-21,https://flyhint.app/en/routes/tas-mil/
+TAS-NQZ,Tashkent,Astana,85,92,98,1756,235,2026-12-21,https://flyhint.app/en/routes/tas-nqz/
+TAS-SEL,Tashkent,Seoul,243,246,266,2031,306,2026-12-21,https://flyhint.app/en/routes/tas-sel/
+TAS-SHA,Tashkent,Shanghai,178,220,280,1493,171,2026-12-21,https://flyhint.app/en/routes/tas-sha/
+TAS-SKD,Tashkent,Samarkand,15,21,156,1105,172,2026-12-21,https://flyhint.app/en/routes/tas-skd/
+TAS-TBS,Tashkent,Tbilisi,152,160,190,1554,172,2026-12-21,https://flyhint.app/en/routes/tas-tbs/
+TBS-AYT,Tbilisi,Antalya,87,102,127,896,247,2026-12-21,https://flyhint.app/en/routes/tbs-ayt/
+TBS-BAK,Tbilisi,Baku,136,153,155,1453,308,2026-12-21,https://flyhint.app/en/routes/tbs-bak/
+TBS-EVN,Tbilisi,Yerevan,70,101,147,1028,234,2026-12-21,https://flyhint.app/en/routes/tbs-evn/
+TBS-IST,Tbilisi,Istanbul,77,81,100,1013,262,2026-12-21,https://flyhint.app/en/routes/tbs-ist/
+TBS-PAR,Tbilisi,Paris,113,125,154,1083,249,2026-12-21,https://flyhint.app/en/routes/tbs-par/
+TBS-TAS,Tbilisi,Tashkent,164,165,203,2611,226,2026-12-21,https://flyhint.app/en/routes/tbs-tas/
+TLV-SKD,Tel Aviv Yafo,Samarkand,222,267,314,1812,206,2026-12-21,https://flyhint.app/en/routes/tlv-skd/
+TLV-TAS,Tel Aviv Yafo,Tashkent,257,285,307,1805,211,2026-12-21,https://flyhint.app/en/routes/tlv-tas/
+UGC-IST,Urgench,Istanbul,185,208,234,1866,270,2026-12-21,https://flyhint.app/en/routes/ugc-ist/
+VNO-MIL,Vilnius,Milan,37,52,72,764,212,2026-12-21,https://flyhint.app/en/routes/vno-mil/
+WAW-BCN,Warsaw,Barcelona,32,46,63,852,227,2026-12-21,https://flyhint.app/en/routes/waw-bcn/
+WAW-MIL,Warsaw,Milan,22,27,37,927,225,2026-12-21,https://flyhint.app/en/routes/waw-mil/
+WAW-PAR,Warsaw,Paris,43,57,79,1061,259,2026-12-21,https://flyhint.app/en/routes/waw-par/
+WAW-ROM,Warsaw,Rome,26,39,54,920,228,2026-12-21,https://flyhint.app/en/routes/waw-rom/
+WAW-TAS,Warsaw,Tashkent,243,276,306,2585,238,2026-12-21,https://flyhint.app/en/routes/waw-tas/
