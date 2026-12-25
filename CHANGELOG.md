@@ -2,6 +2,10 @@
 
 Every change of a formula, threshold, rule or data source used on https://flyhint.app. Dates in UTC.
 
+## 2026-12-25
+- Explore (https://flyhint.app/en/deals/): the best day of a destination is now chosen inside the selected period (before, it was
+  chosen over all dates, so short periods looked empty); the 12 cheapest destinations of the period are always listed.
+
 ## 2026-12-21
 - First open tables: [data/](data/) — typical one-way economy fares on 131 routes, by route and by month of departure
   (median, 25th–75th percentile, number of observations). Same rules as on the site; live numbers: https://flyhint.app/en/routes/ber-sto/
